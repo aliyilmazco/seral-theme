@@ -1,0 +1,53 @@
+{
+  "name": "seral-theme",
+  "displayName": "Seral Theme",
+  "description": "A beautiful color theme for Visual Studio Code",
+  "version": "0.1.0",
+  "publisher": "aliyilmazco",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark theme",
+    "light theme",
+    "github",
+    "stripe",
+    "modern"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Seral Dark (GitHub × Stripe)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/seral-dark-color-theme.json"
+      },
+      {
+        "label": "Seral Light (GitHub × Stripe)",
+        "uiTheme": "vs",
+        "path": "./themes/seral-light-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "@vscode/vsce package",
+    "publish": "@vscode/vsce publish",
+    "install-vsce": "npm install -g @vscode/vsce"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "latest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aliyilmazco/seral-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aliyilmazco/seral-theme/issues"
+  },
+  "homepage": "https://github.com/aliyilmazco/seral-theme#readme",
+  "license": "MIT"
+}

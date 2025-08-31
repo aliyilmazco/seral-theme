@@ -1,0 +1,241 @@
+{
+  "name": "Seral Light (GitHub × Stripe)",
+  "type": "light",
+  "colors": {
+    // Editor colors - GitHub light with Stripe accents
+    "editor.background": "#ffffff",
+    "editor.foreground": "#24292f",
+    "editorLineNumber.foreground": "#656d76",
+    "editorLineNumber.activeForeground": "#635bff",
+    "editor.selectionBackground": "#0969da40",
+    "editor.selectionHighlightBackground": "#635bff20",
+    "editor.lineHighlightBackground": "#f6f8fa",
+    "editorCursor.foreground": "#635bff",
+    "editor.findMatchBackground": "#ffdf5d60",
+    "editor.findMatchHighlightBackground": "#ffdf5d40",
+    "editor.wordHighlightBackground": "#656d7640",
+    "editor.wordHighlightStrongBackground": "#635bff30",
+
+    // Activity Bar - GitHub light
+    "activityBar.background": "#f6f8fa",
+    "activityBar.foreground": "#24292f",
+    "activityBar.activeBorder": "#635bff",
+    "activityBar.inactiveForeground": "#656d76",
+
+    // Side Bar - GitHub light with clean look
+    "sideBar.background": "#f6f8fa",
+    "sideBar.foreground": "#24292f",
+    "sideBar.border": "#d0d7de",
+    "sideBarSectionHeader.background": "#ffffff",
+    "sideBarSectionHeader.foreground": "#24292f",
+
+    // Status Bar - Stripe inspired light
+    "statusBar.background": "#ffffff",
+    "statusBar.foreground": "#425a72",
+    "statusBar.noFolderBackground": "#ffffff",
+    "statusBarItem.hoverBackground": "#f6f8fa",
+
+    // Tab Bar - GitHub light
+    "tab.activeBackground": "#ffffff",
+    "tab.inactiveBackground": "#f6f8fa",
+    "tab.activeForeground": "#24292f",
+    "tab.inactiveForeground": "#656d76",
+    "tab.border": "#d0d7de",
+    "tab.activeBorder": "#635bff",
+
+    // Title Bar
+    "titleBar.activeBackground": "#f6f8fa",
+    "titleBar.activeForeground": "#24292f",
+    "titleBar.inactiveBackground": "#f6f8fa",
+    "titleBar.inactiveForeground": "#656d76",
+
+    // Panel (Terminal, Problems, etc.) - GitHub light
+    "panel.background": "#f6f8fa",
+    "panel.border": "#d0d7de",
+    "panelTitle.activeForeground": "#24292f",
+    "panelTitle.inactiveForeground": "#656d76",
+    "panelTitle.activeBorder": "#635bff",
+
+    // Terminal - GitHub light with vibrant colors
+    "terminal.background": "#ffffff",
+    "terminal.foreground": "#24292f",
+    "terminal.ansiBlack": "#24292f",
+    "terminal.ansiRed": "#cf222e",
+    "terminal.ansiGreen": "#116329",
+    "terminal.ansiYellow": "#4d2d00",
+    "terminal.ansiBlue": "#0969da",
+    "terminal.ansiMagenta": "#8250df",
+    "terminal.ansiCyan": "#1b7c83",
+    "terminal.ansiWhite": "#656d76",
+    "terminal.ansiBrightBlack": "#656d76",
+    "terminal.ansiBrightRed": "#a40e26",
+    "terminal.ansiBrightGreen": "#1a7f37",
+    "terminal.ansiBrightYellow": "#633c01",
+    "terminal.ansiBrightBlue": "#218bff",
+    "terminal.ansiBrightMagenta": "#a475f9",
+    "terminal.ansiBrightCyan": "#3192aa",
+    "terminal.ansiBrightWhite": "#8c959f",
+
+    // Button - Stripe inspired
+    "button.background": "#635bff",
+    "button.foreground": "#ffffff",
+    "button.hoverBackground": "#0a2540",
+
+    // Input - GitHub light style
+    "input.background": "#ffffff",
+    "input.foreground": "#24292f",
+    "input.border": "#d0d7de",
+    "input.placeholderForeground": "#656d76",
+
+    // Dropdown
+    "dropdown.background": "#ffffff",
+    "dropdown.foreground": "#24292f",
+    "dropdown.border": "#d0d7de",
+
+    // List - GitHub light
+    "list.activeSelectionBackground": "#ebedf0",
+    "list.activeSelectionForeground": "#24292f",
+    "list.inactiveSelectionBackground": "#f6f8fa",
+    "list.hoverBackground": "#f6f8fa",
+    "list.focusBackground": "#ebedf0",
+
+    // Badge - Stripe accent
+    "badge.background": "#635bff",
+    "badge.foreground": "#ffffff",
+
+    // Progress Bar
+    "progressBar.background": "#635bff",
+
+    // Notification - GitHub light
+    "notificationCenter.border": "#d0d7de",
+    "notificationCenterHeader.background": "#f6f8fa",
+    "notificationToast.border": "#d0d7de",
+    "notifications.background": "#f6f8fa",
+    "notifications.foreground": "#24292f",
+    "notifications.border": "#d0d7de"
+  },
+  "tokenColors": [
+    {
+      "name": "Comment",
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": {
+        "fontStyle": "italic",
+        "foreground": "#656d76"
+      }
+    },
+    {
+      "name": "String",
+      "scope": ["string", "punctuation.definition.string"],
+      "settings": {
+        "foreground": "#0a3069"
+      }
+    },
+    {
+      "name": "Number",
+      "scope": ["constant.numeric"],
+      "settings": {
+        "foreground": "#0969da"
+      }
+    },
+    {
+      "name": "Boolean",
+      "scope": ["constant.language.boolean"],
+      "settings": {
+        "foreground": "#0969da"
+      }
+    },
+    {
+      "name": "Keyword",
+      "scope": ["keyword", "storage.type", "storage.modifier"],
+      "settings": {
+        "foreground": "#cf222e"
+      }
+    },
+    {
+      "name": "Function",
+      "scope": [
+        "entity.name.function",
+        "meta.function-call",
+        "variable.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#8250df"
+      }
+    },
+    {
+      "name": "Class",
+      "scope": ["entity.name.class", "entity.name.type", "support.class"],
+      "settings": {
+        "foreground": "#953800"
+      }
+    },
+    {
+      "name": "Variable",
+      "scope": ["variable", "meta.definition.variable"],
+      "settings": {
+        "foreground": "#24292f"
+      }
+    },
+    {
+      "name": "Property",
+      "scope": ["variable.other.property", "support.variable.property"],
+      "settings": {
+        "foreground": "#0969da"
+      }
+    },
+    {
+      "name": "Tag",
+      "scope": ["entity.name.tag", "meta.tag"],
+      "settings": {
+        "foreground": "#116329"
+      }
+    },
+    {
+      "name": "Attribute",
+      "scope": ["entity.other.attribute-name"],
+      "settings": {
+        "foreground": "#953800"
+      }
+    },
+    {
+      "name": "Operator",
+      "scope": ["keyword.operator"],
+      "settings": {
+        "foreground": "#cf222e"
+      }
+    },
+    {
+      "name": "Punctuation",
+      "scope": ["punctuation"],
+      "settings": {
+        "foreground": "#24292f"
+      }
+    },
+    {
+      "name": "Import/Export",
+      "scope": [
+        "keyword.control.import",
+        "keyword.control.export",
+        "keyword.control.from"
+      ],
+      "settings": {
+        "foreground": "#635bff"
+      }
+    },
+    {
+      "name": "Regex",
+      "scope": ["string.regexp"],
+      "settings": {
+        "foreground": "#116329"
+      }
+    },
+    {
+      "name": "Escape Character",
+      "scope": ["constant.character.escape"],
+      "settings": {
+        "foreground": "#a40e26"
+      }
+    }
+  ]
+}
