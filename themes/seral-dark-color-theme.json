@@ -369,6 +369,189 @@
       "settings": {
         "foreground": "#ffd700"
       }
+    },
+    {
+      "name": "Markdown Heading",
+      "scope": [
+        "markup.heading",
+        "entity.name.section.markdown",
+        "markup.heading.setext"
+      ],
+      "settings": {
+        "foreground": "#635bff",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Markdown Heading Hash",
+      "scope": ["punctuation.definition.heading.markdown"],
+      "settings": {
+        "foreground": "#ffd700"
+      }
+    },
+    {
+      "name": "Markdown Bold",
+      "scope": ["markup.bold", "punctuation.definition.bold.markdown"],
+      "settings": {
+        "foreground": "#ffd60a",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Markdown Italic",
+      "scope": ["markup.italic", "punctuation.definition.italic.markdown"],
+      "settings": {
+        "foreground": "#a5f3fc",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Markdown Strikethrough",
+      "scope": ["markup.strikethrough"],
+      "settings": {
+        "foreground": "#8b949e",
+        "fontStyle": "strikethrough"
+      }
+    },
+    {
+      "name": "Markdown Code Inline",
+      "scope": [
+        "markup.inline.raw.markdown",
+        "markup.inline.raw.string.markdown"
+      ],
+      "settings": {
+        "foreground": "#ff7b72"
+      }
+    },
+    {
+      "name": "Markdown Code Block",
+      "scope": [
+        "markup.fenced_code.block.markdown",
+        "markup.raw.block.markdown"
+      ],
+      "settings": {
+        "foreground": "#7ee787"
+      }
+    },
+    {
+      "name": "Markdown Code Block Language",
+      "scope": ["fenced_code.block.language.markdown"],
+      "settings": {
+        "foreground": "#ffd700"
+      }
+    },
+    {
+      "name": "Markdown Link",
+      "scope": ["markup.underline.link.markdown"],
+      "settings": {
+        "foreground": "#79c0ff",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Markdown Link Text",
+      "scope": [
+        "string.other.link.title.markdown",
+        "string.other.link.description.markdown"
+      ],
+      "settings": {
+        "foreground": "#58a6ff"
+      }
+    },
+    {
+      "name": "Markdown Link URL",
+      "scope": [
+        "markup.underline.link.image.markdown",
+        "markup.underline.link.markdown"
+      ],
+      "settings": {
+        "foreground": "#79c0ff"
+      }
+    },
+    {
+      "name": "Markdown Image",
+      "scope": ["markup.underline.link.image.markdown"],
+      "settings": {
+        "foreground": "#bc8cff"
+      }
+    },
+    {
+      "name": "Markdown Quote",
+      "scope": [
+        "markup.quote.markdown",
+        "punctuation.definition.quote.begin.markdown"
+      ],
+      "settings": {
+        "foreground": "#8b949e",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Markdown List Marker",
+      "scope": ["punctuation.definition.list.begin.markdown"],
+      "settings": {
+        "foreground": "#ffd700"
+      }
+    },
+    {
+      "name": "Markdown Separator",
+      "scope": ["meta.separator.markdown"],
+      "settings": {
+        "foreground": "#635bff"
+      }
+    },
+    {
+      "name": "Markdown Table",
+      "scope": ["markup.table.markdown"],
+      "settings": {
+        "foreground": "#f0f6fc"
+      }
+    },
+    {
+      "name": "Markdown Table Header",
+      "scope": ["markup.table.header.markdown"],
+      "settings": {
+        "foreground": "#ffd60a",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Markdown Table Border",
+      "scope": [
+        "punctuation.separator.table-cell.markdown",
+        "meta.table.header.markdown punctuation.separator.table-cell.markdown"
+      ],
+      "settings": {
+        "foreground": "#635bff"
+      }
+    },
+    {
+      "name": "Markdown HTML Tags",
+      "scope": ["meta.tag.inline.any.html", "meta.tag.block.any.html"],
+      "settings": {
+        "foreground": "#7ee787"
+      }
+    },
+    {
+      "name": "Markdown HTML Attributes",
+      "scope": ["entity.other.attribute-name.html"],
+      "settings": {
+        "foreground": "#ffd60a"
+      }
+    },
+    {
+      "name": "Markdown Math",
+      "scope": ["markup.math.inline.markdown", "markup.math.block.markdown"],
+      "settings": {
+        "foreground": "#bc8cff"
+      }
+    },
+    {
+      "name": "Markdown Footnote",
+      "scope": ["markup.footnote.markdown"],
+      "settings": {
+        "foreground": "#56d364"
+      }
     }
   ]
 }
