@@ -8,16 +8,34 @@
 
 ## ✨ Features
 
-- 🌙 **Dark Theme**: GitHub's sleek dark interface with Stripe's signature purple accents
-- ☀️ **Light Theme**: Clean GitHub light theme enhanced with modern Stripe colors
-- 🎯 **Professional**: Perfect for developers who love GitHub's aesthetic and Stripe's design
-- 👁️ **Eye-friendly**: Carefully selected colors to reduce eye strain during long coding sessions
-- 🌈 **Rich Syntax**: Comprehensive syntax highlighting for all popular programming languages
-- 🎨 **Consistent UI**: Harmonious color scheme throughout the entire VS Code interface
-
 ## 🚀 Installation
 
+## 🖼️ Theme Previews
+
+### 🌙 Dark Theme
+
+![Seral Dark Theme Preview](dark.png)
+
+### ☀️ Light Theme
+
+![Seral Light Theme Preview](light.png)
+
 ### From VS Code Marketplace (Recommended)
+
+## 📝 Changelog
+
+### 0.1.1 (2025-09-02)
+
+- Added preview images for dark and light themes to README
+- Updated JSON syntax highlighting: property names and array indexes now gold in dark theme
+- Improved function color to gold in dark theme
+- Various palette and scope tweaks for GitHub × Stripe consistency
+
+### 0.1.0
+
+- Initial release: GitHub × Stripe inspired dark and light themes
+- Comprehensive syntax highlighting for popular languages
+- Extension icon and documentation
 
 1. Open **Extensions** in VS Code (`Ctrl+Shift+X` or `Cmd+Shift+X`)
 2. Search for "**Seral Theme**"

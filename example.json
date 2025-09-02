@@ -1,0 +1,81 @@
+{
+  "name": "seral-theme-comprehensive-test",
+  "version": "1.2.3",
+  "description": "Comprehensive JSON test file for Seral Theme syntax highlighting",
+
+  "author": {
+    "name": "Ali Yılmaz",
+    "email": "ali@example.com",
+    "social": {
+      "github": "https://github.com/aliyilmazco",
+      "website": null
+    }
+  },
+
+  "numbers": {
+    "integer": 42,
+    "float": 3.14159,
+    "negative": -123,
+    "exponential": 1.23e-4,
+    "hex": "0xFF",
+    "binary": "0b1010"
+  },
+
+  "booleans": {
+    "isActive": true,
+    "isDisabled": false,
+    "isEmpty": null
+  },
+
+  "strings": {
+    "simple": "Hello World",
+    "escaped": "Line 1\\nLine 2\\tTabbed",
+    "unicode": "Unicode: \\u00A9 \\u2603",
+    "path": "/Users/aliyilmaz/projects",
+    "url": "https://marketplace.visualstudio.com"
+  },
+
+  "arrays": [
+    "first item",
+    "second item",
+    123,
+    true,
+    null,
+    {
+      "nested": "object"
+    },
+    ["nested", "array"]
+  ],
+
+  "colors": {
+    "primary": "#635bff",
+    "secondary": "#0a2540",
+    "success": "#3fb950",
+    "warning": "#ffd60a",
+    "error": "#ff7b72",
+    "info": "#79c0ff"
+  },
+
+  "features": {
+    "syntax-highlighting": true,
+    "json-support": true,
+    "json5-support": false,
+    "error-detection": true
+  },
+
+  "schema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "name": { "type": "string" },
+      "version": { "type": "string" }
+    }
+  },
+
+  "special-cases": {
+    "empty-string": "",
+    "space-string": " ",
+    "number-as-string": "123",
+    "boolean-as-string": "true"
+  }
+}

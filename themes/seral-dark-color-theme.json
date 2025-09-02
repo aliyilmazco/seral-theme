@@ -235,6 +235,140 @@
       "settings": {
         "foreground": "#ffa198"
       }
+    },
+    {
+      "name": "JSON Key",
+      "scope": [
+        "support.type.property-name.json",
+        "meta.object-literal.key.json",
+        "variable.other.property.json"
+      ],
+      "settings": {
+        "foreground": "#ffd700"
+      }
+    },
+    {
+      "name": "JSON String",
+      "scope": [
+        "string.quoted.double.json",
+        "meta.structure.dictionary.value.json string.quoted.double.json"
+      ],
+      "settings": {
+        "foreground": "#a5f3fc"
+      }
+    },
+    {
+      "name": "JSON Number",
+      "scope": [
+        "constant.numeric.json",
+        "meta.structure.dictionary.value.json constant.numeric.json"
+      ],
+      "settings": {
+        "foreground": "#ffd60a"
+      }
+    },
+    {
+      "name": "JSON Boolean",
+      "scope": [
+        "constant.language.json",
+        "meta.structure.dictionary.value.json constant.language.json"
+      ],
+      "settings": {
+        "foreground": "#ff7b72"
+      }
+    },
+    {
+      "name": "JSON Null",
+      "scope": [
+        "constant.language.null.json",
+        "meta.structure.dictionary.value.json constant.language.null.json"
+      ],
+      "settings": {
+        "foreground": "#8b949e",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "JSON Punctuation",
+      "scope": [
+        "punctuation.definition.string.begin.json",
+        "punctuation.definition.string.end.json",
+        "punctuation.separator.dictionary.key-value.json",
+        "punctuation.separator.dictionary.pair.json",
+        "punctuation.separator.array.json",
+        "punctuation.definition.dictionary.begin.json",
+        "punctuation.definition.dictionary.end.json",
+        "punctuation.definition.array.begin.json",
+        "punctuation.definition.array.end.json"
+      ],
+      "settings": {
+        "foreground": "#635bff"
+      }
+    },
+    {
+      "name": "JSON Comments",
+      "scope": ["comment.line.double-slash.json", "comment.block.json"],
+      "settings": {
+        "foreground": "#8b949e",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "JSON Invalid/Error",
+      "scope": ["invalid.illegal.json", "invalid.deprecated.json"],
+      "settings": {
+        "foreground": "#ff7b72",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "JSON Path Expression",
+      "scope": ["meta.path.json", "string.unquoted.json"],
+      "settings": {
+        "foreground": "#ffd60a"
+      }
+    },
+    {
+      "name": "JSON Schema Keywords",
+      "scope": ["keyword.other.json", "storage.type.json"],
+      "settings": {
+        "foreground": "#ff7b72"
+      }
+    },
+    {
+      "name": "JSON5 Extensions",
+      "scope": [
+        "string.quoted.single.json5",
+        "comment.line.json5",
+        "comment.block.json5"
+      ],
+      "settings": {
+        "foreground": "#a5f3fc"
+      }
+    },
+    {
+      "name": "JSON Array/Object Structure",
+      "scope": ["meta.structure.array.json", "meta.structure.dictionary.json"],
+      "settings": {
+        "foreground": "#f0f6fc"
+      }
+    },
+    {
+      "name": "JSON Escape Sequences",
+      "scope": [
+        "constant.character.escape.json",
+        "constant.character.numeric.json"
+      ],
+      "settings": {
+        "foreground": "#ffa198"
+      }
+    },
+    {
+      "name": "JSON Array Index",
+      "scope": ["meta.array.index.json", "constant.numeric.index.json"],
+      "settings": {
+        "foreground": "#ffd700"
+      }
     }
   ]
 }
