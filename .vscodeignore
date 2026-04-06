@@ -12,7 +12,13 @@ vsc-extension-quickstart.md
 **/*.ts
 example.js
 example.py
+example.md
+example.json
 CONTRIBUTING.md
+.github/**
+icon.svg
+dark.png
+light.png
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*

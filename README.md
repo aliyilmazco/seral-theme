@@ -1,31 +1,48 @@
-# 🎨 Seral Theme
+# Seral Theme
 
-> A beautiful GitHub × Stripe inspired color theme for Visual Studio Code
+> A beautiful GitHub x Stripe inspired color theme for Visual Studio Code
 
-[![Version](https://img.shields.io/badge/version-0.1.0-blue.svg)](https://github.com/aliyilmazco/seral-theme)
+[![Version](https://img.shields.io/badge/version-0.1.3-blue.svg)](https://github.com/aliyilmazco/seral-theme)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![VS Code](https://img.shields.io/badge/VS%20Code-1.74+-brightgreen.svg)](https://code.visualstudio.com/)
 
-## ✨ Features
+## Features
 
-- 🌙 **Dark Theme**: GitHub's sleek dark interface with Stripe's signature purple accents
-- ☀️ **Light Theme**: Clean GitHub light theme enhanced with modern Stripe colors
-- 🎯 **Professional**: Perfect for developers who love GitHub's aesthetic and Stripe's design
-- 👁️ **Eye-friendly**: Carefully selected colors to reduce eye strain during long coding sessions
-- 🌈 **Rich Syntax**: Comprehensive syntax highlighting for all popular programming languages
-- 🎨 **Consistent UI**: Harmonious color scheme throughout the entire VS Code interface
-- 💎 **JSON Highlighting**: Special gold accents for JSON property names and array indexes
-- ⚡ **Function Focus**: Golden yellow highlighting for function definitions and calls
+- **Dark Theme**: GitHub's sleek dark interface with Stripe's signature purple accents
+- **Light Theme**: Clean GitHub light theme enhanced with modern Stripe colors
+- **Professional**: Perfect for developers who love GitHub's aesthetic and Stripe's design
+- **Eye-friendly**: Carefully selected colors to reduce eye strain during long coding sessions
+- **Rich Syntax**: Comprehensive syntax highlighting for all popular programming languages
+- **Consistent UI**: Harmonious color scheme throughout the entire VS Code interface
+- **JSON Highlighting**: Special gold accents for JSON property names and array indexes
+- **Function Focus**: Golden yellow highlighting for function definitions and calls
 
-## 🚀 Installation
+## Installation
 
-## 🖼️ Theme Previews
+### From VS Code Marketplace (Recommended)
 
-### 🌙 Dark Theme
+1. Open **Extensions** in VS Code (`Ctrl+Shift+X` or `Cmd+Shift+X`)
+2. Search for "**Seral Theme**"
+3. Click **Install**
+4. Go to `File > Preferences > Color Theme` and select:
+   - **Seral Dark (GitHub x Stripe)** for dark mode
+   - **Seral Light (GitHub x Stripe)** for light mode
+
+### Manual Installation
+
+1. Download the latest `.vsix` file from [Releases](https://github.com/aliyilmazco/seral-theme/releases)
+2. Install via command line:
+   ```bash
+   code --install-extension seral-theme-0.1.3.vsix
+   ```
+
+## Theme Previews
+
+### Dark Theme
 
 Perfect for night coding sessions with GitHub's sophisticated dark palette enhanced by Stripe's modern purple accents. Features golden highlights for functions and JSON elements to improve code readability.
 
-![Seral Dark Theme Preview](dark.png)
+![Seral Dark Theme Preview](https://raw.githubusercontent.com/aliyilmazco/seral-theme/main/dark.png)
 
 **Key Features:**
 
@@ -34,11 +51,11 @@ Perfect for night coding sessions with GitHub's sophisticated dark palette enhan
 - Stripe purple accents (`#635bff`) for modern visual appeal
 - Enhanced JSON syntax with gold property names and array indexes
 
-### ☀️ Light Theme
+### Light Theme
 
 Clean and professional light theme perfect for daytime development. Combines GitHub's classic light design with Stripe's elegant color touches.
 
-![Seral Light Theme Preview](light.png)
+![Seral Light Theme Preview](https://raw.githubusercontent.com/aliyilmazco/seral-theme/main/light.png)
 
 **Key Features:**
 
@@ -47,28 +64,9 @@ Clean and professional light theme perfect for daytime development. Combines Git
 - Consistent with GitHub's light interface you already know
 - Subtle Stripe color accents for a modern touch
 
-## 🎨 Color Palette
+## Color Palette
 
-### From VS Code Marketplace (Recommended)
-
-1. Open **Extensions** in VS Code (`Ctrl+Shift+X` or `Cmd+Shift+X`)
-2. Search for "**Seral Theme**"
-3. Click **Install**
-4. Go to `File > Preferences > Color Theme` and select:
-   - **Seral Dark (GitHub × Stripe)** for dark mode
-   - **Seral Light (GitHub × Stripe)** for light mode
-
-### Manual Installation
-
-1. Download the latest `.vsix` file from [Releases](https://github.com/aliyilmazco/seral-theme/releases)
-2. Install via command line:
-   ```bash
-   code --install-extension seral-theme-0.1.0.vsix
-   ```
-
-## 🎨 Color Palette
-
-### 🌙 Dark Theme (GitHub × Stripe)
+### Dark Theme (GitHub x Stripe)
 
 - **Background**: `#021024` - GitHub's dark primer
 - **Foreground**: `#f0f6fc` - Clean white text
@@ -81,7 +79,7 @@ Clean and professional light theme perfect for daytime development. Combines Git
 - **JSON Keys**: `#ffd700` - Gold for property names
 - **Comments**: `#8b949e` - Subtle gray
 
-### ☀️ Light Theme (GitHub × Stripe)
+### Light Theme (GitHub x Stripe)
 
 - **Background**: `#ffffff` - Pure white
 - **Foreground**: `#24292f` - GitHub's text color
@@ -94,23 +92,11 @@ Clean and professional light theme perfect for daytime development. Combines Git
 - **JSON Keys**: `#8250df` - Purple for property names
 - **Comments**: `#656d76` - Medium gray
 
-## 📝 Changelog
+## Changelog
 
-### 0.1.2 (2025-09-02)
+See [CHANGELOG.md](CHANGELOG.md) for a detailed list of changes.
 
-- Added preview images for dark and light themes to README
-- Updated JSON syntax highlighting: property names and array indexes now gold in dark theme
-- Improved function color to gold in dark theme
-- Various palette and scope tweaks for GitHub × Stripe consistency
-- Added markdown syntax colors
-
-### 0.1.1
-
-- Initial release: GitHub × Stripe inspired dark and light themes
-- Comprehensive syntax highlighting for popular languages
-- Extension icon and documentation
-
-## 🤝 Contributing
+## Contributing
 
 We love contributions! Please read our [Contributing Guide](CONTRIBUTING.md) to get started.
 
@@ -128,23 +114,23 @@ npm install
 npm run package
 
 # Install locally for testing
-code --install-extension seral-theme-0.1.0.vsix
+code --install-extension seral-theme-0.1.3.vsix
 ```
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## ⭐ Show Your Support
+## Show Your Support
 
 If you like this theme, please:
 
-- ⭐ Star this repository
-- 🐛 Report bugs or request features
-- 📢 Share it with your friends
-- 💝 Consider supporting the project
+- Star this repository
+- Report bugs or request features
+- Share it with your friends
+- Consider supporting the project
 
-## 🔗 Links
+## Links
 
 - [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=aliyilmazco.seral-theme)
 - [GitHub Repository](https://github.com/aliyilmazco/seral-theme)
@@ -153,5 +139,5 @@ If you like this theme, please:
 ---
 
 <p align="center">
-  Made with ❤️ by <a href="https://github.com/aliyilmazco">Ali Yılmaz</a>
+  Made with love by <a href="https://github.com/aliyilmazco">Ali Yilmaz</a>
 </p>
