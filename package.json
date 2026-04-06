@@ -2,7 +2,7 @@
   "name": "seral-theme",
   "displayName": "Seral Theme",
   "description": "A beautiful color theme for Visual Studio Code",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "publisher": "aliyilmazco",
   "icon": "icon.jpg",
   "engines": {
@@ -34,10 +34,13 @@
       }
     ]
   },
+  "galleryBanner": {
+    "color": "#021024",
+    "theme": "dark"
+  },
   "scripts": {
-    "package": "@vscode/vsce package",
-    "publish": "@vscode/vsce publish",
-    "install-vsce": "npm install -g @vscode/vsce"
+    "package": "vsce package",
+    "publish": "vsce publish"
   },
   "devDependencies": {
     "@vscode/vsce": "latest"
