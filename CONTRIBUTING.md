@@ -5,7 +5,7 @@ Thank you for your interest in contributing to Seral Theme! This document provid
 ## Getting Started
 
 1. Fork the repository
-2. Clone your fork: `git clone https://github.com/aliyilmazco/seral-theme.git`
+2. Clone your fork: `git clone https://github.com/<your-username>/seral-theme.git`
 3. Create a new branch for your feature: `git checkout -b feature-name`
 4. Make your changes
 5. Test your changes

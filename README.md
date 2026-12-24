@@ -1,143 +1,101 @@
-# Seral Theme
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aliyilmazco/seral-theme/main/icon.jpg" alt="Seral Theme icon" width="96" height="96">
+</p>
 
-> A beautiful GitHub x Stripe inspired color theme for Visual Studio Code
+<h1 align="center">Seral Theme</h1>
 
-[![Version](https://img.shields.io/badge/version-0.1.3-blue.svg)](https://github.com/aliyilmazco/seral-theme)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![VS Code](https://img.shields.io/badge/VS%20Code-1.74+-brightgreen.svg)](https://code.visualstudio.com/)
+<p align="center">
+  Dark and light color themes for Visual Studio Code,<br>
+  combining GitHub's clarity with Stripe's purple.
+</p>
 
-## Features
+<p align="center">
+  <a href="https://github.com/aliyilmazco/seral-theme/releases/latest"><img src="https://img.shields.io/github/v/release/aliyilmazco/seral-theme?label=version&color=635bff" alt="Latest version"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=aliyilmazco.seral-theme"><img src="https://img.shields.io/badge/VS%20Code-1.74%2B-0a2540" alt="VS Code 1.74 or newer"></a>
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-0a2540" alt="MIT license"></a>
+</p>
 
-- **Dark Theme**: GitHub's sleek dark interface with Stripe's signature purple accents
-- **Light Theme**: Clean GitHub light theme enhanced with modern Stripe colors
-- **Professional**: Perfect for developers who love GitHub's aesthetic and Stripe's design
-- **Eye-friendly**: Carefully selected colors to reduce eye strain during long coding sessions
-- **Rich Syntax**: Comprehensive syntax highlighting for all popular programming languages
-- **Consistent UI**: Harmonious color scheme throughout the entire VS Code interface
-- **JSON Highlighting**: Special gold accents for JSON property names and array indexes
-- **Function Focus**: Golden yellow highlighting for function definitions and calls
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=aliyilmazco.seral-theme">Marketplace</a> &nbsp;·&nbsp;
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/CHANGELOG.md">Changelog</a> &nbsp;·&nbsp;
+  <a href="https://github.com/aliyilmazco/seral-theme/issues">Issues</a>
+</p>
+
+## Seral Dark
+
+![Seral Dark showing a Python file in VS Code](https://raw.githubusercontent.com/aliyilmazco/seral-theme/main/dark.png)
+
+## Seral Light
+
+![Seral Light showing a Python file in VS Code](https://raw.githubusercontent.com/aliyilmazco/seral-theme/main/light.png)
+
+## Highlights
+
+- **Readable by design.** Every syntax color has a contrast ratio of at least 4.5:1 against the editor background, the WCAG AA level for text.
+- **One accent color.** Stripe purple marks focus, active tabs, badges and buttons, in both themes.
+- **The whole window.** Editor, tabs, menus, command palette, terminal, diff view, Git decorations and debug toolbar are all styled.
+- **Matching pair.** Both themes define the same set of colors and rules, so switching between them changes nothing but the palette.
 
 ## Installation
 
-### From VS Code Marketplace (Recommended)
+Open the Command Palette, choose **Extensions: Install Extensions** and search for **Seral Theme**, or run:
 
-1. Open **Extensions** in VS Code (`Ctrl+Shift+X` or `Cmd+Shift+X`)
-2. Search for "**Seral Theme**"
-3. Click **Install**
-4. Go to `File > Preferences > Color Theme` and select:
-   - **Seral Dark (GitHub x Stripe)** for dark mode
-   - **Seral Light (GitHub x Stripe)** for light mode
+```bash
+code --install-extension aliyilmazco.seral-theme
+```
 
-### Manual Installation
+Then pick **Seral Dark** or **Seral Light** with **Preferences: Color Theme** (`Ctrl+K Ctrl+T`, or `Cmd+K Cmd+T` on macOS).
 
-1. Download the latest `.vsix` file from [Releases](https://github.com/aliyilmazco/seral-theme/releases)
-2. Install via command line:
-   ```bash
-   code --install-extension seral-theme-0.1.3.vsix
-   ```
+To install without the Marketplace, download the `.vsix` file from the [latest release](https://github.com/aliyilmazco/seral-theme/releases/latest) and run **Extensions: Install from VSIX...** in VS Code.
 
-## Theme Previews
+## Configuration
 
-### Dark Theme
+Follow the light or dark mode of the operating system:
 
-Perfect for night coding sessions with GitHub's sophisticated dark palette enhanced by Stripe's modern purple accents. Features golden highlights for functions and JSON elements to improve code readability.
+```json
+{
+  "window.autoDetectColorScheme": true,
+  "workbench.preferredDarkColorTheme": "Seral Dark (GitHub × Stripe)",
+  "workbench.preferredLightColorTheme": "Seral Light (GitHub × Stripe)"
+}
+```
 
-![Seral Dark Theme Preview](https://raw.githubusercontent.com/aliyilmazco/seral-theme/main/dark.png)
+Change a single color without affecting other themes:
 
-**Key Features:**
+```json
+{
+  "workbench.colorCustomizations": {
+    "[Seral Dark (GitHub × Stripe)]": {
+      "editor.background": "#0d1117"
+    }
+  }
+}
+```
 
-- Deep blue-black background (`#021024`) reduces eye strain
-- Gold function highlighting (`#ffd700`) for better code navigation
-- Stripe purple accents (`#635bff`) for modern visual appeal
-- Enhanced JSON syntax with gold property names and array indexes
+## Palette
 
-### Light Theme
-
-Clean and professional light theme perfect for daytime development. Combines GitHub's classic light design with Stripe's elegant color touches.
-
-![Seral Light Theme Preview](https://raw.githubusercontent.com/aliyilmazco/seral-theme/main/light.png)
-
-**Key Features:**
-
-- Pure white background (`#ffffff`) for maximum clarity
-- Purple function highlighting (`#8250df`) maintains readability
-- Consistent with GitHub's light interface you already know
-- Subtle Stripe color accents for a modern touch
-
-## Color Palette
-
-### Dark Theme (GitHub x Stripe)
-
-- **Background**: `#021024` - GitHub's dark primer
-- **Foreground**: `#f0f6fc` - Clean white text
-- **Accent**: `#635bff` - Stripe's signature purple
-- **Status Bar**: `#0a2540` - Deep blue from Stripe
-- **Functions**: `#ffd700` - Golden yellow for functions
-- **Strings**: `#a5f3fc` - Soft cyan
-- **Keywords**: `#ff7b72` - GitHub red
-- **Classes**: `#ffd60a` - Bright yellow
-- **JSON Keys**: `#ffd700` - Gold for property names
-- **Comments**: `#8b949e` - Subtle gray
-
-### Light Theme (GitHub x Stripe)
-
-- **Background**: `#ffffff` - Pure white
-- **Foreground**: `#24292f` - GitHub's text color
-- **Accent**: `#635bff` - Stripe purple
-- **Sidebar**: `#f6f8fa` - Light gray
-- **Functions**: `#8250df` - Purple functions
-- **Strings**: `#0a3069` - Deep blue
-- **Keywords**: `#cf222e` - GitHub red
-- **Classes**: `#953800` - Orange brown
-- **JSON Keys**: `#8250df` - Purple for property names
-- **Comments**: `#656d76` - Medium gray
-
-## Changelog
-
-See [CHANGELOG.md](CHANGELOG.md) for a detailed list of changes.
+| Role | Seral Dark | Seral Light |
+| --- | --- | --- |
+| Editor background | `#021024` | `#ffffff` |
+| Text | `#f0f6fc` | `#24292f` |
+| Side bar | `#0d1117` | `#f6f8fa` |
+| Status bar | `#0a2540` | `#ffffff` |
+| Accent | `#635bff` | `#635bff` |
+| Imports and headings | `#857fff` | `#564eea` |
+| Keywords | `#ff7b72` | `#cf222e` |
+| Functions | `#ffd700` | `#8250df` |
+| Classes and types | `#ffd60a` | `#953800` |
+| Strings | `#a5f3fc` | `#0a3069` |
+| Numbers and constants | `#ffd60a` | `#0969da` |
+| Properties | `#79c0ff` | `#0969da` |
+| Tags | `#7ee787` | `#116329` |
+| JSON keys | `#ffd700` | `#0969da` |
+| Comments | `#8b949e` | `#656d76` |
 
 ## Contributing
 
-We love contributions! Please read our [Contributing Guide](CONTRIBUTING.md) to get started.
-
-### Development Setup
-
-```bash
-# Clone the repository
-git clone https://github.com/aliyilmazco/seral-theme.git
-cd seral-theme
-
-# Install dependencies
-npm install
-
-# Package the theme
-npm run package
-
-# Install locally for testing
-code --install-extension seral-theme-0.1.3.vsix
-```
+Bug reports and color suggestions are welcome in the [issue tracker](https://github.com/aliyilmazco/seral-theme/issues). To work on the theme, open the repository in VS Code and press `F5` to preview it in a new window. See the [contributing guide](CONTRIBUTING.md) for details.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Show Your Support
-
-If you like this theme, please:
-
-- Star this repository
-- Report bugs or request features
-- Share it with your friends
-- Consider supporting the project
-
-## Links
-
-- [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=aliyilmazco.seral-theme)
-- [GitHub Repository](https://github.com/aliyilmazco/seral-theme)
-- [Report Issues](https://github.com/aliyilmazco/seral-theme/issues)
-
----
-
-<p align="center">
-  Made with love by <a href="https://github.com/aliyilmazco">Ali Yilmaz</a>
-</p>
+Released under the [MIT License](LICENSE) by [Ali Yilmaz](https://aliyilmaz.co).

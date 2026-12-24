@@ -2,6 +2,21 @@
 
 All notable changes to the Seral Theme will be documented in this file.
 
+## [0.1.4] - 2026-12-24
+
+The 0.1.3 package on the Marketplace was built from the 0.1.2 theme files by mistake, so its changes never reached users. This release delivers them, together with the following:
+
+- Fixed variables inside Python function calls being colored as functions
+- Fixed `null`, `undefined`, `None`, `nil` and Python's `True` and `False` showing as plain text
+- Added the type color to Python built-in types and exceptions
+- Added colors for added, removed and changed lines in diff files
+- Fixed the YAML anchor color
+- Raised the contrast of imports, Markdown headings and links, ignored files, input placeholders and the active line number
+- Added 85 workbench colors that used to fall back to the VS Code defaults (tab strip, focus border, menus, command palette, status bar states, inputs, links, hover, debug toolbar)
+- Matched the dark minimap background to the editor
+- Limited the package to the theme files, icon, license and docs
+- Rewrote the README with a corrected palette and installation steps, and renewed the preview images
+
 ## [0.1.3] - 2026-04-06
 
 - Added 64+ missing workbench colors (diagnostics, git decoration, diff editor, scrollbar, bracket match, merge conflicts, minimap, breadcrumb, peek view)
