@@ -361,7 +361,9 @@
         "entity.name.type",
         "support.class",
         "support.type.python",
-        "support.type.exception.python"
+        "support.type.exception.python",
+        "support.type.swift",
+        "support.type.any.swift"
       ],
       "settings": {
         "foreground": "#ffd60a"
@@ -383,14 +385,17 @@
     },
     {
       "name": "Tag",
-      "scope": ["entity.name.tag", "meta.tag"],
+      "scope": ["entity.name.tag"],
       "settings": {
         "foreground": "#7ee787"
       }
     },
     {
       "name": "Attribute",
-      "scope": ["entity.other.attribute-name"],
+      "scope": [
+        "entity.other.attribute-name",
+        "invalid.deprecated.entity.other.attribute-name.html"
+      ],
       "settings": {
         "foreground": "#ffd60a"
       }
@@ -764,7 +769,10 @@
       "scope": [
         "meta.decorator",
         "punctuation.decorator",
-        "meta.decorator entity.name.function"
+        "meta.decorator entity.name.function",
+        "entity.name.function.decorator.python",
+        "punctuation.definition.decorator.python",
+        "meta.function.decorator.python > support.type.python"
       ],
       "settings": {
         "foreground": "#d2a8ff"
@@ -810,8 +818,8 @@
       "name": "CSS Value",
       "scope": [
         "support.constant.property-value.css",
-        "keyword.other.unit.css",
-        "keyword.other.unit.scss",
+        "support.constant.color",
+        "source.css keyword.other.unit",
         "constant.other.color.rgb-value.hex.css"
       ],
       "settings": {
@@ -863,6 +871,20 @@
       "scope": ["support.function.builtin.shell"],
       "settings": {
         "foreground": "#ffd700"
+      }
+    },
+    {
+      "name": "String Interpolation",
+      "scope": ["string meta.embedded"],
+      "settings": {
+        "foreground": "#f0f6fc"
+      }
+    },
+    {
+      "name": "Package and Import Path",
+      "scope": ["storage.modifier.package", "storage.modifier.import"],
+      "settings": {
+        "foreground": "#f0f6fc"
       }
     },
     {

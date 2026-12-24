@@ -2,6 +2,18 @@
 
 All notable changes to the Seral Theme will be documented in this file.
 
+## [0.1.5] - 2026-12-24
+
+- Fixed the selected and hovered rows in the light theme's side bar and panel, which had the same color as the background
+- Made the selected suggestion easier to see in the light theme
+- Fixed plain text between JSX and TSX tags being colored as a tag
+- Fixed CSS units and color names not using the CSS value color
+- Added the type color to Swift's built-in types
+- Fixed plain variables inside interpolated strings being colored as text in Ruby, Swift and other languages
+- Matched Python decorators to the TypeScript decorator color
+- Fixed Java and Groovy package and import paths being colored as keywords
+- Added links to the README translations and renewed the preview images
+
 ## [0.1.4] - 2026-12-24
 
 The 0.1.3 package on the Marketplace was built from the 0.1.2 theme files by mistake, so its changes never reached users. This release delivers them, together with the following:
