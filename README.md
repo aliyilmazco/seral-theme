@@ -16,6 +16,19 @@
 </p>
 
 <p align="center">
+  <b>English</b> ·
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/docs/i18n/README.tr.md">Türkçe</a> ·
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/docs/i18n/README.es.md">Español</a> ·
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/docs/i18n/README.de.md">Deutsch</a> ·
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/docs/i18n/README.fr.md">Français</a> ·
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/docs/i18n/README.pt-BR.md">Português (Brasil)</a> ·
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/docs/i18n/README.ru.md">Русский</a> ·
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/docs/i18n/README.zh-CN.md">简体中文</a> ·
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/docs/i18n/README.ja.md">日本語</a> ·
+  <a href="https://github.com/aliyilmazco/seral-theme/blob/main/docs/i18n/README.ko.md">한국어</a>
+</p>
+
+<p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=aliyilmazco.seral-theme">Marketplace</a> &nbsp;·&nbsp;
   <a href="https://github.com/aliyilmazco/seral-theme/blob/main/CHANGELOG.md">Changelog</a> &nbsp;·&nbsp;
   <a href="https://github.com/aliyilmazco/seral-theme/issues">Issues</a>
@@ -31,7 +44,7 @@
 
 ## Highlights
 
-- **Readable by design.** Every syntax color has a contrast ratio of at least 4.5:1 against the editor background, the WCAG AA level for text.
+- **Readable by design.** Every syntax color the themes define has a contrast ratio of at least 4.5:1 against the editor background, the WCAG AA level for text.
 - **One accent color.** Stripe purple marks focus, active tabs, badges and buttons, in both themes.
 - **The whole window.** Editor, tabs, menus, command palette, terminal, diff view, Git decorations and debug toolbar are all styled.
 - **Matching pair.** Both themes define the same set of colors and rules, so switching between them changes nothing but the palette.

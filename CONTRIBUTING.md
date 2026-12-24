@@ -44,6 +44,10 @@ Thank you for your interest in contributing to Seral Theme! This document provid
 - Test with various file types (JavaScript, Python, HTML, CSS, etc.)
 - Ensure colors work well together and don't strain the eyes
 
+## Translations
+
+The English `README.md` is the reference. Translations are in `docs/i18n/README.<language>.md` and are not part of the packaged extension. When you change the README, update the translations you can, and name the others in your pull request.
+
 ## Submitting Changes
 
 1. Ensure your changes don't break existing functionality
